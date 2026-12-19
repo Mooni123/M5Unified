@@ -8,6 +8,7 @@
 #include "Power_Class.hpp"
 #include "m5unified_i2c_addr.hpp"
 #include "M5IOE1_Class.hpp"
+#include <cmath>
 
 #if defined (M5UNIFIED_PC_BUILD)
 #include <cassert>
@@ -3162,7 +3163,7 @@ namespace m5
     }
 
 #endif
-    if (isfinite(f))
+    if (std::isfinite(f))
     {
       return f * 1000;
     }
