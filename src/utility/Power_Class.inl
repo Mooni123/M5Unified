@@ -9,6 +9,7 @@
 #include "m5unified_i2c_addr.hpp"
 #include "M5IOE1_Class.hpp"
 #include <cmath>
+#include <math.h>
 
 #if defined (M5UNIFIED_PC_BUILD)
 #include <cassert>
